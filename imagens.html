@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagens em HTML</title>
+</head>
+
+<body>
+    <main>
+        <section id="imagens" aria-labelledby="imagens-h">
+            <header>
+                <h2 id="imagens-h">Uso de Imagens em HTML</h2>
+                <p>Imagens são elementos visuais importantes em páginas web. A tag usada para exibir imagens é
+                    <code>&lt;img&gt;</code>.</p>
+            </header>
+
+            <h3>Atributos principais</h3>
+            <ul>
+                <li><strong>src</strong>: Define o caminho da imagem (local ou URL).</li>
+                <li><strong>alt</strong>: Texto alternativo exibido se a imagem não carregar. Essencial para
+                    acessibilidade.</li>
+                <li><strong>width</strong> e <strong>height</strong>: Definem as dimensões da imagem em pixels.</li>
+            </ul>
+
+            <h3>Exemplo básico</h3>
+            <p>Imagem local com texto alternativo e dimensões definidas:</p>
+            <pre><code>&lt;img src="foto.jpg" alt="Foto de exemplo" width="300" height="200"&gt;</code></pre>
+            <img src="foto.jpg" alt="Foto de exemplo" width="300" height="200">
+
+            <h3>Imagem animada (GIF)</h3>
+            <p>Você pode usar arquivos GIF para animações simples:</p>
+            <pre><code>&lt;img src="animacao.gif" alt="Animação divertida"&gt;</code></pre>
+            <img src="animacao.gif" alt="Animação divertida">
+
+            <h3>Imagem hospedada em outro servidor</h3>
+            <p>Use uma URL completa como <code>src</code>:</p>
+            <pre><code>&lt;img src="https://www.exemplo.com/imagem.jpg" alt="Imagem externa"&gt;</code></pre>
+            <img src="https://www.exemplo.com/imagem.jpg" alt="Imagem externa">
+
+            <h3>Imagem como link</h3>
+            <p>Você pode transformar uma imagem em um link clicável:</p>
+            <pre><code>&lt;a href="https://www.exemplo.com"&gt;&lt;img src="logo.png" alt="Logo do site"&gt;&lt;/a&gt;</code></pre>
+            <a href="https://www.exemplo.com">
+                <img src="logo.png" alt="Logo do site" width="150">
+            </a>
+
+            <h3>Imagem com título (tooltip)</h3>
+            <p>Use o atributo <code>title</code> para mostrar uma dica ao passar o mouse:</p>
+            <pre><code>&lt;img src="icone.png" alt="Ícone" title="Clique para saber mais"&gt;</code></pre>
+            <img src="icone.png" alt="Ícone" title="Clique para saber mais" width="100">
+        </section>
+
+    </main>
+
+</body>
+
+</html>

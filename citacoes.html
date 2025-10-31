@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Exemplos e explicações das tags HTML: abbr, address, bdo, blockquote, cite e q." />
+    <title>Exemplos: abbr · address · bdo · blockquote · cite · q</title>
+    <style>
+        :root { --max-w: 900px; --accent:#0b69ff; --muted:#555; }
+        body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height:1.6; color:#111; padding:2rem; display:flex; justify-content:center; }
+        .container { max-width:var(--max-w); width:100%; }
+        header { margin-bottom:1.25rem; }
+        h1 { margin:0 0 .25rem 0; font-size:1.4rem; }
+        p.lead { margin:0; color:var(--muted); }
+        section { border-top:1px solid #e6e6e6; padding:1rem 0; }
+        h2 { margin:0 0 .5rem 0; font-size:1.05rem; color:var(--accent); }
+        .ex { background:#fafafa; border:1px solid #eee; padding:.75rem; border-radius:6px; margin-top:.5rem; }
+        footer { margin-top:1.5rem; font-size:.9rem; color:var(--muted); }
+        code { background:#f2f2f2; padding:.15rem .35rem; border-radius:4px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Guia rápido: abbr · address · bdo · blockquote · cite · q</h1>
+            <p class="lead">Para cada tag há uma breve explicação e um exemplo de uso prático.</p>
+        </header>
+
+        <main>
+            <section id="abbr" aria-labelledby="abbr-h">
+                <h2 id="abbr-h">&lt;abbr&gt; — Abreviação</h2>
+                <p>Use <code>&lt;abbr&gt;</code> para marcar abreviações ou siglas; inclua o atributo <code>title</code> para fornecer a forma expandida (útil para acessibilidade). Navegadores e leitores de tela costumam ler o título.</p>
+                <div class="ex">
+                    Exemplo: A linguagem <abbr title="HyperText Markup Language">HTML</abbr> é usada para estruturar páginas web.
+                </div>
+            </section>
+
+            <section id="address" aria-labelledby="address-h">
+                <h2 id="address-h">&lt;address&gt; — Informações de contato</h2>
+                <p><code>&lt;address&gt;</code> representa informação de contato do autor ou da pessoa/organização responsável pelo conteúdo da seção ou do documento. Não é um elemento para formatação genérica.</p>
+                <div class="ex">
+                    Exemplo:
+                    <address>
+                        João Silva<br />
+                        Desenvolvedor Front‑end<br />
+                        <a href="mailto:joao.silva@example.com">joao.silva@example.com</a>
+                    </address>
+                </div>
+            </section>
+
+            <section id="bdo" aria-labelledby="bdo-h">
+                <h2 id="bdo-h">&lt;bdo&gt; — Direção do texto (BiDi override)</h2>
+                <p><code>&lt;bdo&gt;</code> força a direção do texto (atributo <code>dir</code>). Útil para corrigir ordem de leitura quando mistura idiomas com direções diferentes (LTR/RTL).</p>
+                <div class="ex">
+                    Exemplo (texto em inglês forçado para leitura da direita para a esquerda):
+                    <div class="ex" aria-hidden="false">
+                        <bdo dir="rtl">This text will be displayed right‑to‑left.</bdo>
+                    </div>
+                </div>
+            </section>
+
+            <section id="blockquote" aria-labelledby="blockquote-h">
+                <h2 id="blockquote-h">&lt;blockquote&gt; — Citação em bloco</h2>
+                <p><code>&lt;blockquote&gt;</code> é usado para citações longas ou em bloco. Pode ter o atributo <code>cite</code> apontando para a fonte original; use um elemento <code>&lt;footer&gt;</code> ou <code>&lt;cite&gt;</code> para atribuição.</p>
+                <div class="ex">
+                    Exemplo:
+                    <blockquote cite="https://example.com/origem">
+                        <p>O design centrado no usuário melhora a eficiência e a satisfação ao usar produtos digitais.</p>
+                        <footer>— Fonte: <cite>Pesquisa de Usabilidade 2023</cite></footer>
+                    </blockquote>
+                </div>
+            </section>
+
+            <section id="cite" aria-labelledby="cite-h">
+                <h2 id="cite-h">&lt;cite&gt; — Referência a uma obra</h2>
+                <p><code>&lt;cite&gt;</code> identifica o título de uma obra (livro, artigo, relatório, etc.) ou a fonte de uma citação — não deve ser usado para citar pessoas por si só.</p>
+                <div class="ex">
+                    Exemplo: Para entender princípios de design, consulte <cite>Design de Interação</cite> de referência.
+                </div>
+            </section>
+
+            <section id="q" aria-labelledby="q-h">
+                <h2 id="q-h">&lt;q&gt; — Citação curta (inline)</h2>
+                <p><code>&lt;q&gt;</code> serve para citações curtas dentro de um parágrafo; o navegador normalmente adiciona aspas tipográficas automaticamente.</p>
+                <div class="ex">
+                    Exemplo: Ela comentou: <q>Vamos testar a nova interface amanhã</q> e todos concordaram.
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            Página de exemplo seguindo boas práticas de marcação, sem dependências externas.
+        </footer>
+    </div>
+</body>
+</html>

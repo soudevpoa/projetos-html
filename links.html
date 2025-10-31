@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links em HTML</title>
+</head>
+
+<body>
+    <main id="main">
+        <section id="links" aria-labelledby="links-h">
+            <header>
+                <h1 id="links-h">Links HTML</h1>
+                <p>Links HTML são hiperlinks. Você pode clicar em um link e acessar outro documento.</p>
+                <h2>Exemplos de Links:</h2>
+            </header>
+            <ul>
+                <li><a href="https://www.w3schools.com/" target="_blank">Visit W3Schools.com!</a></li>
+            </ul>
+        </section>
+        <section id="tipos-links" aria-labelledby="tipos-links-h">
+            <header>
+                <h2 id="tipos-links-h">Tipos de Links e Exemplos</h2>
+                <p>Veja abaixo os principais tipos de links e como usá-los no HTML:</p>
+            </header>
+
+            <h3>Targets de Links</h3>
+            <ul>
+                <li><code>_self</code> – Padrão. Abre o documento na <strong>mesma janela/aba</strong> em que foi
+                    clicado.</li>
+                <li><code>_blank</code> – Abre o documento em uma <strong>nova janela ou aba</strong>.</li>
+                <li><code>_parent</code> – Abre o documento no <strong>frame principal</strong>.</li>
+                <li><code>_top</code> – Abre o documento no <strong>corpo inteiro da janela</strong>, ignorando frames.
+                </li>
+            </ul>
+
+            <h3>URLs Absolutas vs. Relativas</h3>
+            <p><strong>URL absoluta:</strong> contém o endereço completo do recurso.</p>
+            <p>Exemplo: <a href="https://www.exemplo.com/pagina.html"
+                    target="_blank">https://www.exemplo.com/pagina.html</a></p>
+
+            <p><strong>URL relativa:</strong> aponta para um recurso dentro do mesmo site ou pasta.</p>
+            <p>Exemplo: <a href="pagina.html">pagina.html</a></p>
+
+            <h3>Imagem como Link</h3>
+            <p>Você pode usar uma imagem como link:</p>
+            <a href="https://www.google.com">
+                <img src="logo.png" alt="Logo do site" width="150">
+            </a>
+
+            <h3>Link para um Endereço de E-mail</h3>
+            <p>Use o protocolo <code>mailto:</code> para criar um link que abre o cliente de e-mail:</p>
+            <a href="mailto:contato@exemplo.com">Enviar e-mail</a>
+
+            <h3>Botão como Link</h3>
+            <p>Você pode estilizar um link como botão usando CSS ou usar um botão com JavaScript:</p>
+            <button onclick="document.location='https://www.growdev.com.br'" class="botao-link">Ir para o site</button>
+
+            <h3>Títulos dos Links</h3>
+            <p>O atributo <code>title</code> exibe uma dica ao passar o mouse sobre o link:</p>
+            <a href="https://www.exemplo.com" title="Clique para visitar o site">Site com título</a>
+        </section>
+        <section id="ancoras" aria-labelledby="ancoras-h">
+            <header>
+                <h2 id="ancoras-h">Links com Marcadores (Âncoras Internas)</h2>
+                <p>Você pode criar links que levam o usuário diretamente para uma parte específica da mesma página
+                    usando marcadores.</p>
+            </header>
+
+            <h3>Como funciona</h3>
+            <p>Para isso, você precisa:</p>
+            <ol>
+                <li>Adicionar um <code>id</code> ao elemento de destino (como um título ou seção).</li>
+                <li>Criar um link com <code>href="#id-do-destino"</code>.</li>
+            </ol>
+
+            <h3>Exemplo</h3>
+            <p>Suponha que você tenha uma seção com o título:</p>
+            <pre><code>&lt;h2 id="contato"&gt;Contato&lt;/h2&gt;</code></pre>
+
+            <p>Você pode criar um link que leva direto a essa seção:</p>
+            <pre><code>&lt;a href="#contato"&gt;Ir para Contato&lt;/a&gt;</code></pre>
+
+            <p>Ao clicar nesse link, o navegador rola a página até o elemento com <code>id="contato"</code>.</p>
+
+            <h3>Exemplo funcional</h3>
+            <p><a href="#contato">Ir para a seção de Contato</a></p>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <!-- Simulação da seção de destino -->
+            <h2 id="contato">Contato</h2>
+            <p>Esta é a seção de contato que o link acima acessa diretamente.</p>
+        </section>
+
+
+    </main>
+</body>
+
+</html>
